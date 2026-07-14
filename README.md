@@ -34,6 +34,18 @@ The pipeline that turned real coaching sessions into a working demo:
 
 See [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for a component-level breakdown.
 
+## Documentation
+
+This repo carries the planning and build documentation for the project — the same standard A-Bot holds client work to, applied to its own:
+
+| Document | What it covers |
+|---|---|
+| [Product Requirements (PRD)](docs/PRD.md) | Product intent, success criteria, user journeys, and the full functional/non-functional requirements — a sanitized version of the internal PRD. |
+| [Methodology](docs/METHODOLOGY.md) | How real coaching sessions became a verified persona: the IP pipeline, the accuracy fact-check, persona-as-style, guardrails, and the pre-launch evaluation gate. |
+| [Architecture](docs/ARCHITECTURE.md) | Component-level design, the trust boundary, key decisions and their rationale, and data flow. |
+
+Every document is sanitized: it documents *how the system was built and why*, and deliberately excludes the private coaching corpus, voice guide, and knowledge-base content.
+
 ## Guardrails (First-Class, Not an Afterthought)
 
 - **Transparent demo identity** — the bot never claims to *be* Jake; it's always presented as an AI demo
@@ -48,7 +60,7 @@ To be explicit: the **coaching transcripts**, the **voice/style guide**, and the
 
 ## Status
 
-Early and minimal. This repo will grow with more build documentation over time.
+Live. The demo bot is deployed on [abotdevelopments.com](https://abotdevelopments.com), and this repo documents how it was built — product requirements, methodology, and architecture. It will continue to grow as the project evolves.
 
 ---
 
